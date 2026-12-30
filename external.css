@@ -1,0 +1,88 @@
+/* Base page */
+body {
+    background-color: rgb(85, 85, 248);
+}
+
+/* Main card that wraps the whole product page */
+.outer {
+    width: 1200px;
+    height: 620px;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: white;
+    text-align: center;
+}
+
+.outer h1 {
+    height: 50px;
+    margin: 0;
+    background-color: white;
+    color: rgb(85, 85, 248);
+    text-align: left;
+}
+
+/* Bordered box holding the image and details */
+.inner {
+    width: 1100px;
+    height: 480px;
+    margin: 20px auto;
+    padding: 10px;
+    border: 1px solid gray;
+    text-align: left;
+}
+
+/* Product image */
+.image {
+    display: inline-block;
+    width: 500px;
+    height: 400px;
+    margin: 20px;
+    border: 1px solid gray;
+}
+
+.image img {
+    width: 480px;
+    height: 350px;
+    margin: 10px;
+}
+
+/* Product info column */
+.details {
+    display: inline-block;
+    vertical-align: top;
+    width: 480px;
+    height: 400px;
+    padding: 10px;
+}
+
+.details h2 {
+    font-size: 25px;
+    color: black;
+    text-align: left;
+}
+
+.details h3 {
+    color: gray;
+    text-align: left;
+}
+
+.details p {
+    font-size: 15px;
+    color: gray;
+    text-align: left;
+}
+
+/* Rating and sale price accents */
+.details span {
+    font-size: 20px;
+    color: rgb(85, 85, 248);
+}
+
+/* Buttons */
+button {
+    width: 130px;
+    height: 40px;
+    border-radius: 5px;
+    background-color: rgb(85, 85, 248);
+    color: white;
+}
